@@ -1,3 +1,5 @@
+**English** | [Türkçe](README.tr.md) | [Azərbaycanca](README.az.md)
+
 # OderoPay for Laravel
 
 Laravel wrapper for the [OderoPay](https://developer.oderopay.com.tr/az) payment gateway. Supports both Azerbaijan (`odero.az`) and Turkey (`oderopay.com.tr`) regions with sandbox and live environments.
